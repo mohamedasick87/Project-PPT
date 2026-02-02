@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sathya's Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin:0;
+            padding:5;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+        .hapsc {
+    background: #0f3024;
+    padding: 1.5rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.hapsc {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.hapsc li {
+    margin: 0 1.5rem;
+}
+
+.hapsc li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 0.5rem;
+    transition: color 0.3s ease;
+}
+
+.hapsc li a:hover {
+    color: #f0a500;
+}
+
+        section {
+            padding: 5rem 2rem;
+            min-height: 6px;
+            align-items: center;
+        }
+        #home {
+    background: #896186;
+    color: white;
+    text-align: center;
+    padding: 8rem 2rem;
+}
+
+.home-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: left;
+    gap: 2rem;
+}
+
+.home-text {
+    flex: 1;
+    min-width: 250px;
+}
+
+.home-text h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.home-text p {
+    font-size: 1.5rem;
+}
+
+.home-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 250px;
+}
+
+.profile-img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .home-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home-text, .home-image {
+        width: 100%;
+        }
+}
+        .education-list {
+            margin: 2rem 0;
+            padding: 1rem;
+            background: #f1f1f1;
+            border-radius: 10px;
+            width: 80%;
+        }
+        .project-card {
+            background: white;
+            padding: 1.5rem;
+            margin: 1rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            width: 80%;
+            max-width: 600px;
+        }
+        section#skills {
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .skill-card {
+            flex: 0 1 150px;
+            background-color: #e8f0fe;
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+        }
+        .contact-form {
+            width: 90%;
+            max-width: 500px;
+            margin: 2rem auto;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin: 0.5rem 0;
+        }
+        button {
+            background: #4CAF50;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="hapsc">
+        <ul class="hapsc-u1">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <section id="home">
+        <div class="home-container">
+          <div class="home-text">
+            <h1>Sathya A</h1>
+            <p>Full Stack Developer</p>
+          </div>
+          <div class="home-image">
+            <img src="sathya-removebg-preview.png" alt="Profile" class="profile-img">
+          </div>
+        </div>
+    </section>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Computer Science graduate passionate about software development and data analysis.</p>
+        
+        <div class="education-list">
+            <h3>Education</h3>
+            <ul>
+                <li>B.E. Computer Science - Kings College</li>
+                <li>12th Grade: 84%</li>
+                <li>10th Grade: 82%</li>
+            </ul>
+        </div>
+    </section>
+    <section id="projects">
+        <h2>Projects</h2>        
+        <div class="projects">
+            <h3>Plant Disease Detection</h3>
+            <p>Python-based solution using machine learning</p>
+            <ul>
+                <li>98% accuracy</li>
+                <li>Image processing</li>
+            </ul>
+        </div>
+        <div class="project-card">
+            <h3>Quiz Platform</h3>
+            <p>Web application for online quizzes</p>
+            <ul>
+                <li>Spring Boot backend</li>
+                <li>PostgreSQL database</li>
+            </ul>
+        </div>
+    </section>
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">Java</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">SQL</div>
+            <div class="skill-card">GitHub</div>
+        </div>
+    </section>
